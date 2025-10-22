@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, sou Maike Belfiori 👋
 
-<!--
-**maikebelfiori12-create/maikebelfiori12-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧑‍💻 Quem eu sou
 
-Here are some ideas to get you started:
+Eu sou um estudante de engenharia de software, com grande interesse na area tecnológica, conhecendo novas linguas de programação como java, aprendendo também a utilização de ferramentas para a automação de tarefas. Gosto muito da parte de front-end, arquitetura e design, e segurança de informações.
+Descobrindo em com area irei atuar futuramente.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 **No momento:** Tudo é novo para mim, iniciei a faculdade a pouco tempo, e descobrindo em quais areas preciso me aprofundar mais.
+
+
+
+| **Linguagem principal** | Java, IntelliJ, Git |
+
+---
+
+### 🌐 Onde me Encontrar
+
+Ficarei feliz em conectar e discutir sobre novos aprendizados e futuras oportunidades de empregos.
+
+
+* **Email:** maikebelfiori12@gmail.com
+
+---
+
+[![Crachá da sua Linguagem favorita](https://img.shields.io/badge/Feito%20com-[GitHub]-orange?style=for-the-badge&logo=[Nome%20do%20Logo])](https://github.com/SEU-USERNAME)
+
